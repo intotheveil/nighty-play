@@ -1,0 +1,17 @@
+{
+  "name": "Nighty",
+  "short_name": "Nighty",
+  "description": "Pour the light, set off the chain, wake the festival town.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1e1219",
+  "theme_color": "#2b1a24",
+  "categories": ["games", "puzzle"],
+  "icons": [
+    { "src": "art/icon_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "art/icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "art/icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
