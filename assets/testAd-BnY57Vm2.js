@@ -1,0 +1,1 @@
+import{Mt as e,Pt as t}from"./index-1CuQYqsn.js";var n=1500;function r(r){return new Promise(i=>{let a=e(`div`,`testad`,`test-ad`),o=e=>{clearTimeout(s),a.remove(),i(e)},s=setTimeout(()=>o(!0),n);a.append(e(`div`,``,void 0,`Test advert`),t(`red`,`btn-test-ad-close`,`Close`,null,()=>o(!1))),r.append(a)})}export{r as testAd};
